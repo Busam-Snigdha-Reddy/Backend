@@ -28,7 +28,7 @@ Content-Type: application/json
 DELETE http://localhost:4000/user-api/users/697dbab270d45782fa5fbad4
 
 
-############################### PRODUCT APIS ##############################
+############################### PRODUCT APIS ###############################
 
 ### Read all products
 GET http://localhost:4000/product-api/products

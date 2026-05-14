@@ -1,8 +1,9 @@
 import exp from'express'
-import {UserModel} from '../WEEK-3/models/userModel.js'
+import {UserModel} from '../models/userModel.js'
 import {hash,compare} from 'bcryptjs'
 import jwt from 'jsonwebtoken'
-import {verifyToken} from '../WEEK-3/middlewares/verifyToken.js'
+import {verifyToken} from '../middlewares/verifyToken.js'
+export const userApp=exp.Router()
 //USER API ROUTES
 //POST ROUTE
 userApp.post('/users',async(req,res)=>{
@@ -18,8 +19,8 @@ userApp.post('/users',async(req,res)=>{
     //send response
     res.status(201).json({message:"user created"})
 })
-import {verifyToken} from '../WEEK-3/middlewares/verifyToken.js'
-export const userApp=exp.Router()
+
+
 
 //USER API ROUTES
 //POST ROUTE
